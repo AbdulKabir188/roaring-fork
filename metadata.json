@@ -1,0 +1,6 @@
+{
+  "name": "Roaring Fork",
+  "description": "An elegant, highly-polished web application for Roaring Fork: a rugged and refined Wood-Fired Western Bistro with locations backdrops, menus, private dining bookings, reservation requests, and an interactive lookbook.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
